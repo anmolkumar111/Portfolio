@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anmol Kumar | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Header / Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Anmol<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="hero section">
+        <div class="hero-content">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="name">Anmol Kumar</h1>
+            <h2 class="title">Computer Science Student</h2>
+            <p class="tagline">Passionate about Web Development, Networking, and Generative AI.</p>
+            <div class="hero-buttons">
+                <a href="Anmol(1).cv1.pdf" download class="btn btn-primary"><i class="fas fa-file-download"></i> Download CV</a>
+                <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="profile.jpg" alt="Anmol Kumar" id="profile-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. About Me -->
+    <section id="about" class="about section bg-alt">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Introduction & Career Objective</h3>
+                <p>Hello! I am a passionate and dedicated Bachelor of Technology student specializing in Computer Science and Engineering. I bridge the gap between complex logic and beautiful, efficient web interactions.</p>
+                <p><strong>Career Objective:</strong> To leverage my problem-solving skills and technical proficiency in a challenging software development role, contributing to innovative projects while continuously growing as a technology professional in collaborative environments.</p>
+            </div>
+            <div class="personal-details">
+                <h3>Personal Details</h3>
+                <ul>
+                    <li><strong><i class="fas fa-map-marker-alt"></i> Location:</strong> Punjab / Uttar Pradesh, India</li>
+                    <li><strong><i class="fas fa-envelope"></i> Email:</strong> chaudharyanmol048@gmail.com</li>
+                    <li><strong><i class="fas fa-phone-alt"></i> Phone:</strong> +91-8791139251</li>
+                    <li><strong><i class="fas fa-graduation-cap"></i> Degree:</strong> B.Tech CSE</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="skills section">
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="skills-wrapper">
+            <!-- Progress Bars -->
+            <div class="skills-bars">
+                <h3>Core Languages & Web</h3>
+                <div class="skill-box">
+                    <span class="skill-title">HTML5 & CSS3</span>
+                    <div class="skill-bar"><span class="skill-per" style="width: 90%;"></span></div>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-title">JavaScript</span>
+                    <div class="skill-bar"><span class="skill-per" style="width: 85%;"></span></div>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-title">Java & C/C++</span>
+                    <div class="skill-bar"><span class="skill-per" style="width: 80%;"></span></div>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-title">Python</span>
+                    <div class="skill-bar"><span class="skill-per" style="width: 70%;"></span></div>
+                </div>
+            </div>
+            <!-- Labels & Tags -->
+            <div class="skills-tags">
+                <div class="tag-group">
+                    <h3>Frameworks</h3>
+                    <div class="tags">
+                        <span>Bootstrap</span><span>Node.js</span><span>React</span><span>Django</span>
+                    </div>
+                </div>
+                <div class="tag-group">
+                    <h3>Tools / Platforms</h3>
+                    <div class="tags">
+                        <span>Git & GitHub</span><span>VS Code</span><span>MySQL</span><span>MongoDB</span><span>Gen AI (ChatGPT, Claude, DeepSeek)</span>
+                    </div>
+                </div>
+                <div class="tag-group">
+                    <h3>Soft Skills</h3>
+                    <div class="tags">
+                        <span>Problem-Solving</span><span>Team Player</span><span>Project Management</span><span>Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Education Section -->
+    <section id="education" class="education section bg-alt">
+        <h2 class="section-title">My <span>Education</span></h2>
+        <div class="timeline">
+            <!-- Timeline Item -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Since August 2020</div>
+                <div class="timeline-content">
+                    <h3>Lovely Professional University</h3>
+                    <h4>Bachelor of Technology - Computer Science and Engineering</h4>
+                    <p><strong>Location:</strong> Punjab, India</p>
+                    <p><strong>Performance:</strong> CGPA 6.7</p>
+                </div>
+            </div>
+            <!-- Timeline Item -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">April 2021 - March 2022</div>
+                <div class="timeline-content">
+                    <h3>IIMT Academy</h3>
+                    <h4>Intermediate</h4>
+                    <p><strong>Location:</strong> Meerut, Uttar Pradesh</p>
+                    <p><strong>Performance:</strong> 75%</p>
+                </div>
+            </div>
+            <!-- Timeline Item -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">April 2019 - March 2020</div>
+                <div class="timeline-content">
+                    <h3>IIMT Academy</h3>
+                    <h4>Matriculation</h4>
+                    <p><strong>Location:</strong> Meerut, Uttar Pradesh</p>
+                    <p><strong>Performance:</strong> 87%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Experience / Training Section -->
+    <section id="experience" class="experience section">
+        <h2 class="section-title">Experience & <span>Training</span></h2>
+        <div class="timeline">
+            <!-- Timeline Item -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Dec 2024 - Feb 2025</div>
+                <div class="timeline-content">
+                    <h3><a href="https://drive.google.com/file/d/1gRu2M_I3XTyXxu2LcQO4eAMlOhL2KDNe/view?usp=sharing" target="_blank" style="transition: 0.3s;" onmouseover="this.style.color='var(--primary-color)'" onmouseout="this.style.color='inherit'">Computer Communications Specialization <i class="fas fa-external-link-alt" style="font-size: 0.9rem; color: var(--primary-color);"></i></a></h3>
+                    <h4>University of Colorado Colorado Springs (Online)</h4>
+                    <ul>
+                        <li>Covered TCP/IP, packet switching, LANs, P2P protocols, and network algorithms.</li>
+                        <li>Built a strong foundation in computer networking and protocol design.</li>
+                        <li>Built a theoretical foundation in networking applicable to real-world systems.</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Timeline Item -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Nov 2023 - Jan 2024</div>
+                <div class="timeline-content">
+                    <h3><a href="https://drive.google.com/file/d/1YJ0Hlfn_AYg5kaP1yw51qsjAKOe9ku3X/view?usp=sharing" target="_blank" style="transition: 0.3s;" onmouseover="this.style.color='var(--primary-color)'" onmouseout="this.style.color='inherit'">Legacy Responsive Web Design Developer <i class="fas fa-external-link-alt" style="font-size: 0.9rem; color: var(--primary-color);"></i></a></h3>
+                    <h4>Hands-on Training</h4>
+                    <ul>
+                        <li>Successfully completed 300 hours of intensive hands-on training.</li>
+                        <li>Tech stacks used: HTML5, CSS3, Flexbox, Responsive Design, Accessibility, and Web Layouts.</li>
+                        <li>Gained strong proficiency in HTML5 for structured, semantic, and accessible web content development.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Projects Section -->
+    <section id="projects" class="projects section bg-alt">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <div class="project-cards">
+            <!-- Project Card -->
+            <div class="card">
+                <div class="card-content">
+                    <h3 class="card-title">House of Sniff</h3>
+                    <p class="card-desc">Designed a user-friendly fragrance showcase platform structured for smooth product exploration. Delivered a visually engaging, fast-loading website targeting optimal UI/UX structure and engagement.</p>
+                    <div class="card-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="card-links">
+                    <a href="https://github.com/anmolkumar111" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://houseofsniff.com/" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                </div>
+            </div>
+            <!-- Project Card -->
+            <div class="card">
+                <div class="card-content">
+                    <h3 class="card-title">AI Study Planner</h3>
+                    <p class="card-desc">A smart, full-stack Django application designed to help students generate optimized study schedules based on exam dates and topic difficulty. Features AI-driven prioritization, real-time progress tracking, and cognitive load balancing for enhanced productivity.</p>
+                    <div class="card-tech">
+                        <span>Python</span><span>Django</span><span>SQLite</span><span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="card-links">
+                    <a href="https://github.com/anmolkumar111/AI-Study-Planner" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://ai-study-planner-sigma.vercel.app/" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Achievements / Certifications Section -->
+    <section id="achievements" class="achievements section">
+        <h2 class="section-title">Achievements & <span>Certificates</span></h2>
+        <div class="achieve-container">
+            <!-- Certifications -->
+            <div class="cert-list">
+                <h3><i class="fas fa-award"></i> Certifications</h3>
+                <ul>
+                    <li>
+                        <strong><a href="https://drive.google.com/file/d/1gRu2M_I3XTyXxu2LcQO4eAMlOhL2KDNe/view?usp=sharing" target="_blank" style="color: var(--primary-color);">Computer Communication (Specialization) <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></strong> - University of Colorado (Coursera)
+                        <span class="cert-date">Nov 2024</span>
+                    </li>
+                    <li>
+                        <strong><a href="https://drive.google.com/file/d/1GNOPelg57J6sNh764zYA_QF-5ckD1q_v/view?usp=sharing" target="_blank" style="color: var(--primary-color);">The Bits and Bytes of Computer Networking <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></strong> - Google (Coursera)
+                        <span class="cert-date">Sept 2024</span>
+                    </li>
+                    <li>
+                        <strong><a href="https://drive.google.com/file/d/1Wm3MsRkuWsiwwgfhjvQ-SFIizzsVyq5W/view?usp=sharing" target="_blank" style="color: var(--primary-color);">Build Generative AI Apps and Solutions with No-Code <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></strong> - Udemy
+                        <span class="cert-date">Aug 2024</span>
+                    </li>
+                    <li>
+                        <strong><a href="https://drive.google.com/file/d/1TkFI8QFozj2g-Dg1Mih_NWAvN_XC-xr6/view?usp=sharing" target="_blank" style="color: var(--primary-color);">Getting Started with Business Analysis <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i></a></strong> - Simplilearn
+                        <span class="cert-date">Nov 2023</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Achievements -->
+            <div class="cert-list">
+                <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                <ul>
+                    <li>
+                        <strong>3rd Position – LPU Freshmen League 2023</strong>
+                        <p>Secured 3rd position in a university-level reel-making competition, showcasing creativity, storytelling skills, and impactful content creation.</p>
+                    </li>
+                    <li>
+                        <strong>Participant - Hack-O-Hackathon</strong>
+                        <p>Contributed to collaborative problem-solving and rapid project development iterations.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section id="contact" class="contact section bg-alt">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <div class="contact-wrapper">
+            <div class="contact-form-container">
+                <form id="contact-form" action="https://formsubmit.co/chaudharyanmol048@gmail.com" method="POST">
+                    <!-- Disable Captcha (Optional but user friendly) -->
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="New Portfolio Message!">
+                    
+                    <div class="input-box">
+                        <input type="text" id="name" name="name" placeholder="Full Name" required>
+                        <span class="error" id="name-error"></span>
+                    </div>
+                    <div class="input-box">
+                        <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        <span class="error" id="email-error"></span>
+                    </div>
+                    <div class="input-box">
+                        <textarea id="message" name="message" cols="30" rows="5" placeholder="Your Message" required></textarea>
+                        <span class="error" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            <div class="social-contact">
+                <h3>Get In Touch</h3>
+                <p>Feel free to connect with me! I'm always open to discussing web development projects, creative ideas or networking opportunities.</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/anmol-kumar11/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/anmolkumar111" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:chaudharyanmol048@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-icons">
+                <a href="https://www.linkedin.com/in/anmol-kumar11/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/anmolkumar111" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <p>&copy; 2026 Anmol Kumar. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
